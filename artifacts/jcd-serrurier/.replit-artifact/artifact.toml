@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "JCD Serrurier"
+version = "1.0.0"
+id = "artifacts/jcd-serrurier"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 20702
+
+[services.development]
+run = "pnpm --filter @workspace/jcd-serrurier run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/jcd-serrurier", "run", "build" ]
+publicDir = "artifacts/jcd-serrurier/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "20702"
+BASE_PATH = "/"

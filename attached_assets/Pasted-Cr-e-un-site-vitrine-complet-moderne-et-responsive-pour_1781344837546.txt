@@ -1,0 +1,179 @@
+Crée un site vitrine complet, moderne et responsive pour une entreprise de serrurerie appelée JCD Serrurier.
+
+Stack souhaitée :
+- React
+- Vite
+- Tailwind CSS
+- Framer Motion pour les animations légères
+- Lucide React pour les icônes
+- Site one-page responsive
+- Code propre, organisé en composants
+
+Identité visuelle :
+- Couleur principale : bleu turquoise
+- Couleurs secondaires : noir, blanc, gris foncé
+- Style : moderne, professionnel, rassurant, premium
+- Utiliser un fond sombre avec des accents turquoise
+- Boutons d’appel très visibles
+- Priorité mobile
+
+Informations entreprise :
+Nom commercial : JCD Serrurier
+Artisan : Dupard Jean Christophe
+Téléphone : 06.25.96.43.70
+Email : jcd.serrurier@gmail.com
+Adresse : 13B Avenue de la Drève, Appartement 05, 59139 Wattignies
+Zone : Wattignies et toute la métropole Lilloise
+
+Texte de présentation :
+JCD Serrurier est un artisan serrurier spécialisé dans l’installation, la réparation et l’assistance en serrurerie. Intervention rapide sur toute la métropole Lilloise, prix transparents, devis gratuit et avis Google 5 étoiles.
+
+Services :
+- Ouverture de porte claquée
+- Ouverture de porte fermée à clé
+- Ouverture de porte de voiture
+- Changement de cylindre
+- Changement de serrure
+- Mise en sécurité après effraction
+- Changement et réparation de volet roulant
+- Intervention sur porte de maison, porte de voiture, porte de garage, porte de boîte aux lettres, baie vitrée et volets roulants
+
+Message commercial :
+Intervention en moins de 30 minutes selon disponibilité et secteur.
+
+Tarifs :
+Créer une section tarifs claire avec cartes.
+
+Tarif jour avec icône soleil :
+Horaires jour : 8h - 21h
+
+Tarif nuit avec icône lune :
+Horaires nuit : 22h - 4h
+Inclure week-end et jours fériés.
+
+Porte claquée :
+- Jour : 89 € TTC
+- Nuit / week-end / jours fériés : 120 € TTC
+
+Porte fermée à clé :
+- Jour : 109 € TTC
+- Nuit / week-end / jours fériés : 159 € TTC
+Texte explicatif : perte de clés, vol, clés cassées, serrure bloquée.
+
+Changement de cylindre :
+- Entre 100 € et 159 € TTC
+
+Mention obligatoire :
+Aucune intervention n’est réalisée sans l’accord préalable du client.
+
+Paiements acceptés :
+Chèque, virement, carte bancaire, espèces.
+
+Structure du site :
+1. Header sticky
+- Logo
+- Navigation : Accueil, Services, Tarifs, Avis, Réalisations, Contact
+- Bouton “Appeler maintenant”
+
+2. Hero
+Titre :
+“Serrurier à Wattignies et métropole Lilloise”
+Sous-titre :
+“Ouverture de porte, changement de serrure, mise en sécurité et dépannage rapide 24h/7j.”
+Boutons :
+“Appeler le 06.25.96.43.70”
+“Demander un devis gratuit”
+Badges :
+“Intervention rapide”
+“Devis gratuit”
+“Prix transparents”
+“Avis Google 5★”
+
+3. Section avantages
+Cartes :
+- Artisan local
+- Intervention rapide
+- Prix transparents
+- Avis Google 5★
+- Accord client avant intervention
+
+4. Section services
+Créer des cartes modernes avec icônes.
+
+5. Section tarifs
+Créer des cartes tarifaires lisibles avec icônes soleil/lune.
+Ajouter la mention d’accord préalable du client.
+
+6. Section avis Google
+Créer des cartes d’avis clients 5 étoiles.
+Avis exemples :
+“Intervention rapide et efficace. Un vrai professionnel.”
+“Très sérieux, ponctuel, professionnel et agréable.”
+“Prix correct, service rapide, je recommande à 100%.”
+“Devis clair, intervention transparente et sympathique.”
+Ajouter bouton “Voir les avis Google”.
+
+7. Section galerie / réalisations
+Créer une grille responsive.
+Prévoir des images dans /public/images :
+- logo-jcd.png
+- intervention-1.jpg
+- intervention-2.jpg
+- avis-google.jpg
+- carte-contact.jpg
+
+Prévoir aussi une zone vidéo dans /public/videos :
+- intervention.mp4
+- presentation.mp4
+
+Les médias doivent être facilement remplaçables.
+
+8. Section zone d’intervention
+Texte :
+“Basé à Wattignies, JCD Serrurier intervient rapidement à Lille, Villeneuve-d’Ascq, Roubaix, Tourcoing, Loos, Lambersart, Marcq-en-Barœul, Seclin, Lesquin et dans les communes voisines.”
+
+9. Section contact
+Formulaire avec :
+- Nom
+- Téléphone
+- Email
+- Type d’intervention
+- Message
+
+Boutons :
+- Envoyer ma demande
+- Appeler maintenant
+
+Coordonnées :
+Dupard Jean Christophe
+06.25.96.43.70
+jcd.serrurier@gmail.com
+13B Avenue de la Drève, Appartement 05, 59139 Wattignies
+
+10. Footer
+- Logo
+- Coordonnées
+- Services
+- Zone d’intervention
+- Copyright
+
+Fonctionnalités :
+- Bouton téléphone cliquable avec lien tel:+33625964370
+- Bouton email avec mailto:jcd.serrurier@gmail.com
+- Formulaire qui ouvre un mailto avec les informations remplies
+- Bouton WhatsApp optionnel avec le numéro
+- Barre d’appel fixe en bas sur mobile
+- Animations légères
+- Scroll smooth
+- Responsive parfait mobile/tablette/desktop
+
+SEO :
+Ajouter dans index.html :
+Title :
+JCD Serrurier Wattignies | Dépannage serrurerie métropole Lilloise
+
+Description :
+JCD Serrurier intervient à Wattignies et dans toute la métropole Lilloise pour ouverture de porte, changement de serrure, cylindre, mise en sécurité et volets roulants. Devis gratuit, prix transparents, avis Google 5★.
+
+Le site doit être prêt à publier, avec un design professionnel et moderne.
+Génère tous les fichiers nécessaires.
