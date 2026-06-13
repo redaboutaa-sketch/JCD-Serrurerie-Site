@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "zXA4uL-k8I6LPPa1tv9il"
+uri = "file://artifacts/jcd-serrurier-video/public/audio/bg_music.mp3"
+type = "audio"
+title = "JCD Serrurier background music"

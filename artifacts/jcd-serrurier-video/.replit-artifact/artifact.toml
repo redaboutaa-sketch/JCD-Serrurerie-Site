@@ -1,0 +1,31 @@
+kind = "video"
+previewPath = "/jcd-serrurier-video/"
+title = "JCD Serrurier — Vidéo de présentation"
+version = "1.0.0"
+id = "artifacts/jcd-serrurier-video"
+router = "path"
+
+[[integratedSkills]]
+name = "video-js"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/jcd-serrurier-video/" ]
+localPort = 24808
+
+[services.development]
+run = "pnpm --filter @workspace/jcd-serrurier-video run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/jcd-serrurier-video", "run", "build" ]
+publicDir = "artifacts/jcd-serrurier-video/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "24808"
+BASE_PATH = "/jcd-serrurier-video/"
