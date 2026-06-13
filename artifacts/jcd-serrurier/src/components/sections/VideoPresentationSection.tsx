@@ -68,7 +68,7 @@ export default function VideoPresentationSection() {
           >
             <video
               className="w-full aspect-video object-cover"
-              src={`${import.meta.env.BASE_URL}videos/presentation-jcd.mp4`}
+              src={`${import.meta.env.BASE_URL}videos/presentation-jcd-v2.mp4`}
               autoPlay
               loop
               muted
