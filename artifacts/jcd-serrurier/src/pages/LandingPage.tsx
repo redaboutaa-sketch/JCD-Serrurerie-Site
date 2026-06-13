@@ -10,6 +10,7 @@ import ZoneIntervention from "@/components/sections/ZoneIntervention";
 import Contact from "@/components/sections/Contact";
 import Footer from "@/components/sections/Footer";
 import MobileCallBar from "@/components/sections/MobileCallBar";
+import VideoPresentationSection from "@/components/sections/VideoPresentationSection";
 
 export default function LandingPage() {
   return (
@@ -17,6 +18,7 @@ export default function LandingPage() {
       <Header />
       <main className="flex-1 w-full pb-16 md:pb-0">
         <Hero />
+        <VideoPresentationSection />
         <Avantages />
         <Services />
         <Tarifs />

@@ -1,0 +1,201 @@
+Je veux modifier le site vitrine JCD Serrurier existant.
+
+Objectif :
+Intégrer la vidéo de présentation fournie juste en dessous de la section Hero, de manière moderne, dynamique, responsive et professionnelle.
+
+Vidéo à utiliser :
+Le fichier vidéo fourni doit être placé dans :
+/public/videos/presentation-jcd.mp4
+
+Créer une nouvelle section juste après la Hero section, avant la section avantages/services.
+
+Nom de la section :
+VideoPresentationSection
+
+Comportement de la vidéo :
+- La vidéo doit tourner automatiquement en boucle
+- Elle doit être en autoplay
+- Elle doit être muted pour permettre l’autoplay sur mobile
+- Elle doit être playsInline pour iPhone/mobile
+- Elle doit être responsive
+- Elle ne doit pas afficher les contrôles par défaut
+- Elle doit avoir un rendu moderne avec coins arrondis
+- Ajouter une légère ombre turquoise
+- Ajouter un contour fin turquoise ou un glow léger
+- Ajouter un effet dynamique au scroll avec Framer Motion
+- Ajouter un effet léger de zoom ou flottement au hover sur desktop
+- La vidéo doit être bien centrée
+- Elle doit conserver un bon ratio visuel sans déformation avec object-cover
+
+Design souhaité :
+La section doit garder l’identité visuelle du site :
+- fond noir ou dégradé noir/gris très foncé
+- touches bleu turquoise
+- texte blanc
+- style premium, moderne, artisan professionnel
+
+Contenu de la section :
+Titre :
+“Découvrez JCD Serrurier en action”
+
+Sous-titre :
+“Un artisan serrurier local, réactif et transparent pour vos urgences à Wattignies et dans toute la métropole Lilloise.”
+
+Badges sous le titre ou autour de la vidéo :
+- Intervention rapide
+- Devis gratuit
+- Prix annoncés avant intervention
+- Avis Google 5★
+
+Ajouter aussi un petit bouton sous la vidéo :
+“Appeler maintenant”
+avec le lien :
+tel:+33625964370
+
+Code attendu :
+1. Créer un composant React :
+src/components/VideoPresentationSection.jsx
+
+2. Importer et intégrer ce composant dans App.jsx juste après le composant Hero.
+
+3. Utiliser Tailwind CSS pour le design.
+
+4. Utiliser Framer Motion pour les animations.
+
+Exemple de structure souhaitée :
+
+<section id="presentation-video" className="relative py-20 bg-black overflow-hidden">
+  Fond décoratif avec blur turquoise en arrière-plan.
+  Container max-w-6xl mx-auto px-4.
+  Titre + sous-titre centrés.
+  Zone vidéo dans une card moderne.
+  Video en autoplay loop muted playsInline.
+  Bouton appel.
+</section>
+
+Contraintes importantes :
+- Ne pas casser le design existant
+- Ne pas modifier les sections existantes sauf pour importer la nouvelle section
+- Vérifier que le chemin vidéo fonctionne :
+/videos/presentation-jcd.mp4
+- Ajouter un fallback texte si la vidéo ne se charge pas :
+“Votre navigateur ne supporte pas la lecture vidéo.”
+- Le rendu doit être parfait sur mobile, tablette et desktop
+- Sur mobile, la vidéo doit prendre presque toute la largeur de l’écran avec de beaux espacements
+- Sur desktop, la vidéo doit être dans une carte large et premium
+
+Voici le code JSX recommandé à intégrer et adapter au design existant :
+
+import { motion } from "framer-motion";
+import { Phone, Star, Clock, FileCheck, ShieldCheck } from "lucide-react";
+
+export default function VideoPresentationSection() {
+  return (
+    <section id="presentation-video" className="relative py-20 bg-black overflow-hidden">
+      <div className="absolute inset-0 bg-gradient-to-b from-black via-zinc-950 to-black" />
+      <div className="absolute -top-24 left-1/2 h-72 w-72 -translate-x-1/2 rounded-full bg-cyan-400/20 blur-3xl" />
+      <div className="absolute bottom-0 right-0 h-80 w-80 rounded-full bg-cyan-400/10 blur-3xl" />
+
+      <div className="relative z-10 max-w-6xl mx-auto px-4">
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.7 }}
+          className="text-center mb-10"
+        >
+          <span className="inline-flex items-center gap-2 rounded-full border border-cyan-400/40 bg-cyan-400/10 px-4 py-2 text-sm font-semibold text-cyan-300">
+            <Star className="h-4 w-4 fill-current" />
+            Avis Google 5★
+          </span>
+
+          <h2 className="mt-6 text-3xl md:text-5xl font-bold text-white">
+            Découvrez JCD Serrurier en action
+          </h2>
+
+          <p className="mt-4 max-w-2xl mx-auto text-zinc-300 text-base md:text-lg">
+            Un artisan serrurier local, réactif et transparent pour vos urgences à Wattignies
+            et dans toute la métropole Lilloise.
+          </p>
+        </motion.div>
+
+        <motion.div
+          initial={{ opacity: 0, scale: 0.94 }}
+          whileInView={{ opacity: 1, scale: 1 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.8 }}
+          className="relative mx-auto max-w-4xl"
+        >
+          <div className="absolute -inset-1 rounded-[2rem] bg-gradient-to-r from-cyan-400/60 via-cyan-200/20 to-cyan-400/60 blur-xl opacity-60" />
+
+          <div className="relative overflow-hidden rounded-[2rem] border border-cyan-400/40 bg-zinc-950 shadow-2xl shadow-cyan-500/20">
+            <video
+              className="w-full aspect-video object-cover transition-transform duration-700 hover:scale-105"
+              src="/videos/presentation-jcd.mp4"
+              autoPlay
+              loop
+              muted
+              playsInline
+              preload="metadata"
+            >
+              Votre navigateur ne supporte pas la lecture vidéo.
+            </video>
+          </div>
+        </motion.div>
+
+        <motion.div
+          initial={{ opacity: 0, y: 25 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.7, delay: 0.15 }}
+          className="mt-8 flex flex-wrap justify-center gap-3"
+        >
+          <div className="flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-sm text-white border border-white/10">
+            <Clock className="h-4 w-4 text-cyan-300" />
+            Intervention rapide
+          </div>
+
+          <div className="flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-sm text-white border border-white/10">
+            <FileCheck className="h-4 w-4 text-cyan-300" />
+            Devis gratuit
+          </div>
+
+          <div className="flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-sm text-white border border-white/10">
+            <ShieldCheck className="h-4 w-4 text-cyan-300" />
+            Prix annoncés avant intervention
+          </div>
+        </motion.div>
+
+        <div className="mt-10 text-center">
+          <a
+            href="tel:+33625964370"
+            className="inline-flex items-center justify-center gap-2 rounded-full bg-cyan-400 px-7 py-4 font-bold text-black shadow-lg shadow-cyan-500/30 transition hover:bg-cyan-300 hover:scale-105"
+          >
+            <Phone className="h-5 w-5" />
+            Appeler maintenant
+          </a>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+Ensuite dans App.jsx :
+Importer le composant :
+
+import VideoPresentationSection from "./components/VideoPresentationSection";
+
+Puis l’ajouter juste après Hero :
+
+<Hero />
+<VideoPresentationSection />
+
+Vérifier ensuite que la vidéo est bien placée dans :
+public/videos/presentation-jcd.mp4
+
+Après intégration, tester :
+- autoplay desktop
+- autoplay mobile
+- responsive
+- boucle automatique
+- affichage juste sous la Hero section
