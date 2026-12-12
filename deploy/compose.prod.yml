@@ -1,0 +1,41 @@
+# JCD Serrurier — PRODUCTION : https://jcdserrurier.fr (canonique) + www -> 301 apex.
+# NE PAS DÉMARRER avant la bascule DNS validée (voir docs/MIGRATION-HOSTINGER.md).
+name: jcd-prod
+services:
+  web:
+    image: jcd-serrurier-web:${JCD_IMAGE_TAG:?JCD_IMAGE_TAG manquant}
+    container_name: jcd-prod-web
+    restart: unless-stopped
+    read_only: true
+    tmpfs: [/var/cache/nginx, /var/run, /tmp]
+    mem_limit: 128m
+    cpus: 0.5
+    networks: [traefik-public]
+    labels:
+      - traefik.enable=true
+      - traefik.docker.network=traefik-public
+      - traefik.http.services.jcd-prod.loadbalancer.server.port=8080
+      # HSTS identique à l'existant Replit (2 ans, includeSubDomains)
+      - traefik.http.middlewares.jcd-prod-hsts.headers.stsseconds=63072000
+      - traefik.http.middlewares.jcd-prod-hsts.headers.stsincludesubdomains=true
+      - traefik.http.middlewares.jcd-prod-www.redirectregex.regex=^https?://www\.jcdserrurier\.fr/(.*)
+      - traefik.http.middlewares.jcd-prod-www.redirectregex.replacement=https://jcdserrurier.fr/$${1}
+      - traefik.http.middlewares.jcd-prod-www.redirectregex.permanent=true
+      # Apex canonique
+      - traefik.http.routers.jcd-prod.rule=Host(`jcdserrurier.fr`)
+      - traefik.http.routers.jcd-prod.entrypoints=websecure
+      - traefik.http.routers.jcd-prod.tls=true
+      - traefik.http.routers.jcd-prod.tls.certresolver=letsencrypt
+      - traefik.http.routers.jcd-prod.middlewares=jcd-prod-hsts
+      - traefik.http.routers.jcd-prod.service=jcd-prod
+      # www -> apex (certificat propre à www : corrige le défaut HTTPS historique)
+      - traefik.http.routers.jcd-prod-www.rule=Host(`www.jcdserrurier.fr`)
+      - traefik.http.routers.jcd-prod-www.entrypoints=websecure
+      - traefik.http.routers.jcd-prod-www.tls=true
+      - traefik.http.routers.jcd-prod-www.tls.certresolver=letsencrypt
+      - traefik.http.routers.jcd-prod-www.middlewares=jcd-prod-hsts,jcd-prod-www
+      - traefik.http.routers.jcd-prod-www.service=jcd-prod
+
+networks:
+  traefik-public:
+    external: true

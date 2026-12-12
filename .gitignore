@@ -47,3 +47,7 @@ Thumbs.db
 # Replit
 .cache/
 .local/
+
+# Déploiement VPS (secrets / état local)
+deploy/*.env
+.env
