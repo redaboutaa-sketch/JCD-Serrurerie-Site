@@ -1,0 +1,335 @@
+{
+  "tablet": {
+    "replit": {
+      "loadMs": 17001,
+      "consoleErrors": [],
+      "failed": [
+        "https://jcdserrurier.fr/assets/Presentation_1781344809238-IXTRzHyo.mp4 net::ERR_ABORTED",
+        "https://jcdserrurier.fr/assets/intervention_1781344809237-D0I6ToYT.mp4 net::ERR_ABORTED",
+        "https://jcdserrurier.fr/videos/presentation-jcd-v2.mp4 net::ERR_ABORTED",
+        "https://jcdserrurier.fr/assets/Presentation_1781344809238-IXTRzHyo.mp4 net::ERR_ABORTED"
+      ],
+      "statuses": [],
+      "insecure": [],
+      "info": {
+        "title": "JCD Serrurier Wattignies | Dépannage serrurerie métropole Lilloise",
+        "metaDesc": "JCD Serrurier intervient à Wattignies et dans toute la métropole Lilloise pour ouverture de porte, changement de serrure, cylindre, mise en sécurité et volets roulants. Devis gratuit, prix transparents, avis Google 5★.",
+        "robots": "index, follow",
+        "canonical": null,
+        "og": [
+          "og:title=JCD Serrurier Wattignies | Dépannage serrurerie métropole Lilloise",
+          "og:description=JCD Serrurier intervient à Wattignies et dans toute la métropole Lilloise pour ouverture de porte, changement de serrure, cylindre, mise en sécurité et volets roulants. Devis gratuit, prix transparents, avis Google 5★.",
+          "og:type=website"
+        ],
+        "headings": [
+          "H1: Serrurier à Wattignies et métropole Lilloise",
+          "H2: Découvrez JCD Serrurier en action",
+          "H2: Un artisan de confiance, à votre service",
+          "H3: Artisan local",
+          "H3: Intervention rapide",
+          "H3: Prix transparents",
+          "H3: Avis Google 5 étoiles",
+          "H3: Accord client avant intervention",
+          "H2: Services de serrurerie",
+          "H3: Ouverture de porte claquée",
+          "H3: Ouverture de porte fermée à clé",
+          "H3: Ouverture de porte de voiture",
+          "H3: Changement de cylindre",
+          "H3: Changement de serrure",
+          "H3: Mise en sécurité après effraction",
+          "H3: Volet roulant",
+          "H3: Tous types de portes",
+          "H2: Tarifs clairs et affichés",
+          "H3: Tarif de jour",
+          "H3: Tarif de nuit",
+          "H2: Avis Google 5 étoiles",
+          "H2: Nos réalisations",
+          "H2: Zone d'intervention",
+          "H3: Basé à Wattignies",
+          "H3: Intervention rapide garantie",
+          "H3: Disponible 24h/7j",
+          "H2: Besoin d'un serrurier ?",
+          "H3: Coordonnées"
+        ],
+        "links": [
+          "#accueil",
+          "#avis",
+          "#contact",
+          "#realisations",
+          "#services",
+          "#tarifs",
+          "https://wa.me/33625964370",
+          "https://www.google.com/search?q=JCD+Serrurier+Wattignies+avis",
+          "mailto:jcd.serrurier@gmail.com",
+          "mailto:jcd.serrurier@gmail.com?subject=Demande de devis",
+          "tel:+33625964370"
+        ],
+        "sections": [
+          "accueil",
+          "presentation-video",
+          "avantages",
+          "services",
+          "tarifs",
+          "avis",
+          "realisations",
+          "zone",
+          "contact"
+        ],
+        "images": [
+          {
+            "src": "/assets/WhatsApp_Image_2026-06-08_at_19.19.33_1781344690564-CQZFJuUp.jpeg",
+            "ok": true
+          },
+          {
+            "src": "/assets/WhatsApp_Image_2026-06-08_at_20.06.05_1781344690565-BYB4Ub_A.jpeg",
+            "ok": true
+          },
+          {
+            "src": "/assets/WhatsApp_Image_2026-06-08_at_20.06.05_(2)_1781344690564-BTA2g2wm.jpeg",
+            "ok": true
+          },
+          {
+            "src": "/assets/WhatsApp_Image_2026-06-08_at_20.06.05_1781344690565-BYB4Ub_A.jpeg",
+            "ok": true
+          },
+          {
+            "src": "/assets/WhatsApp_Image_2026-06-08_at_19.19.33_1781344690564-CQZFJuUp.jpeg",
+            "ok": true
+          },
+          {
+            "src": "/assets/WhatsApp_Image_2026-06-08_at_20.06.05_(1)_1781344690565-CHeuqr4V.jpeg",
+            "ok": true
+          },
+          {
+            "src": "/assets/WhatsApp_Image_2026-06-08_at_20.06.05_(1)_1781344690565-CHeuqr4V.jpeg",
+            "ok": true
+          },
+          {
+            "src": "/assets/WhatsApp_Image_2026-06-08_at_19.19.33_1781344690564-CQZFJuUp.jpeg",
+            "ok": true
+          }
+        ],
+        "videos": [
+          {
+            "src": "/videos/presentation-jcd-v2.mp4",
+            "paused": true,
+            "muted": true,
+            "loop": true,
+            "autoplay": true,
+            "readyState": 4,
+            "error": null,
+            "dur": 35,
+            "w": 1920,
+            "hgt": 1080
+          },
+          {
+            "src": "/assets/intervention_1781344809237-D0I6ToYT.mp4",
+            "paused": true,
+            "muted": false,
+            "loop": false,
+            "autoplay": false,
+            "readyState": 4,
+            "error": null,
+            "dur": 27,
+            "w": 480,
+            "hgt": 848
+          },
+          {
+            "src": "/assets/Presentation_1781344809238-IXTRzHyo.mp4",
+            "paused": true,
+            "muted": false,
+            "loop": false,
+            "autoplay": false,
+            "readyState": 4,
+            "error": null,
+            "dur": 15,
+            "w": 480,
+            "hgt": 848
+          }
+        ],
+        "mixed": [],
+        "textLen": 7004,
+        "textHash": 2452898921
+      },
+      "videoProgress": {
+        "t0": 2.38,
+        "t1": 4.76,
+        "paused": false
+      },
+      "mobileMenu": {
+        "liensVisiblesAvant": 1,
+        "apres": 2
+      },
+      "shot": "/tmp/claude-0/s/367211004077/scratchpad/qa/out/replit-tablet.png"
+    },
+    "hostinger": {
+      "loadMs": 15980,
+      "consoleErrors": [],
+      "failed": [
+        "https://jcd-76-13-44-177.sslip.io/assets/intervention_1781344809237-D0I6ToYT.mp4 net::ERR_ABORTED",
+        "https://jcd-76-13-44-177.sslip.io/assets/Presentation_1781344809238-IXTRzHyo.mp4 net::ERR_ABORTED",
+        "https://jcd-76-13-44-177.sslip.io/videos/presentation-jcd-v2.mp4 net::ERR_ABORTED"
+      ],
+      "statuses": [],
+      "insecure": [],
+      "info": {
+        "title": "JCD Serrurier Wattignies | Dépannage serrurerie métropole Lilloise",
+        "metaDesc": "JCD Serrurier intervient à Wattignies et dans toute la métropole Lilloise pour ouverture de porte, changement de serrure, cylindre, mise en sécurité et volets roulants. Devis gratuit, prix transparents, avis Google 5★.",
+        "robots": "index, follow",
+        "canonical": null,
+        "og": [
+          "og:title=JCD Serrurier Wattignies | Dépannage serrurerie métropole Lilloise",
+          "og:description=JCD Serrurier intervient à Wattignies et dans toute la métropole Lilloise pour ouverture de porte, changement de serrure, cylindre, mise en sécurité et volets roulants. Devis gratuit, prix transparents, avis Google 5★.",
+          "og:type=website"
+        ],
+        "headings": [
+          "H1: Serrurier à Wattignies et métropole Lilloise",
+          "H2: Découvrez JCD Serrurier en action",
+          "H2: Un artisan de confiance, à votre service",
+          "H3: Artisan local",
+          "H3: Intervention rapide",
+          "H3: Prix transparents",
+          "H3: Avis Google 5 étoiles",
+          "H3: Accord client avant intervention",
+          "H2: Services de serrurerie",
+          "H3: Ouverture de porte claquée",
+          "H3: Ouverture de porte fermée à clé",
+          "H3: Ouverture de porte de voiture",
+          "H3: Changement de cylindre",
+          "H3: Changement de serrure",
+          "H3: Mise en sécurité après effraction",
+          "H3: Volet roulant",
+          "H3: Tous types de portes",
+          "H2: Tarifs clairs et affichés",
+          "H3: Tarif de jour",
+          "H3: Tarif de nuit",
+          "H2: Avis Google 5 étoiles",
+          "H2: Nos réalisations",
+          "H2: Zone d'intervention",
+          "H3: Basé à Wattignies",
+          "H3: Intervention rapide garantie",
+          "H3: Disponible 24h/7j",
+          "H2: Besoin d'un serrurier ?",
+          "H3: Coordonnées"
+        ],
+        "links": [
+          "#accueil",
+          "#avis",
+          "#contact",
+          "#realisations",
+          "#services",
+          "#tarifs",
+          "https://wa.me/33625964370",
+          "https://www.google.com/search?q=JCD+Serrurier+Wattignies+avis",
+          "mailto:jcd.serrurier@gmail.com",
+          "mailto:jcd.serrurier@gmail.com?subject=Demande de devis",
+          "tel:+33625964370"
+        ],
+        "sections": [
+          "accueil",
+          "presentation-video",
+          "avantages",
+          "services",
+          "tarifs",
+          "avis",
+          "realisations",
+          "zone",
+          "contact"
+        ],
+        "images": [
+          {
+            "src": "/assets/WhatsApp_Image_2026-06-08_at_19.19.33_1781344690564-CQZFJuUp.jpeg",
+            "ok": true
+          },
+          {
+            "src": "/assets/WhatsApp_Image_2026-06-08_at_20.06.05_1781344690565-BYB4Ub_A.jpeg",
+            "ok": true
+          },
+          {
+            "src": "/assets/WhatsApp_Image_2026-06-08_at_20.06.05_(2)_1781344690564-BTA2g2wm.jpeg",
+            "ok": true
+          },
+          {
+            "src": "/assets/WhatsApp_Image_2026-06-08_at_20.06.05_1781344690565-BYB4Ub_A.jpeg",
+            "ok": true
+          },
+          {
+            "src": "/assets/WhatsApp_Image_2026-06-08_at_19.19.33_1781344690564-CQZFJuUp.jpeg",
+            "ok": true
+          },
+          {
+            "src": "/assets/WhatsApp_Image_2026-06-08_at_20.06.05_(1)_1781344690565-CHeuqr4V.jpeg",
+            "ok": true
+          },
+          {
+            "src": "/assets/WhatsApp_Image_2026-06-08_at_20.06.05_(1)_1781344690565-CHeuqr4V.jpeg",
+            "ok": true
+          },
+          {
+            "src": "/assets/WhatsApp_Image_2026-06-08_at_19.19.33_1781344690564-CQZFJuUp.jpeg",
+            "ok": true
+          }
+        ],
+        "videos": [
+          {
+            "src": "/videos/presentation-jcd-v2.mp4",
+            "paused": true,
+            "muted": true,
+            "loop": true,
+            "autoplay": true,
+            "readyState": 4,
+            "error": null,
+            "dur": 35,
+            "w": 1920,
+            "hgt": 1080
+          },
+          {
+            "src": "/assets/intervention_1781344809237-D0I6ToYT.mp4",
+            "paused": true,
+            "muted": false,
+            "loop": false,
+            "autoplay": false,
+            "readyState": 4,
+            "error": null,
+            "dur": 27,
+            "w": 480,
+            "hgt": 848
+          },
+          {
+            "src": "/assets/Presentation_1781344809238-IXTRzHyo.mp4",
+            "paused": true,
+            "muted": false,
+            "loop": false,
+            "autoplay": false,
+            "readyState": 4,
+            "error": null,
+            "dur": 15,
+            "w": 480,
+            "hgt": 848
+          }
+        ],
+        "mixed": [],
+        "textLen": 7004,
+        "textHash": 2452898921
+      },
+      "videoProgress": {
+        "t0": 2.34,
+        "t1": 4.72,
+        "paused": false
+      },
+      "mobileMenu": {
+        "liensVisiblesAvant": 1,
+        "apres": 2
+      },
+      "shot": "/tmp/claude-0/s/367211004077/scratchpad/qa/out/hostinger-tablet.png"
+    },
+    "diff": {
+      "sizeA": "768x12395",
+      "sizeB": "768x12395",
+      "diffPixels": 0,
+      "diffPct": 0
+    },
+    "sameContent": true
+  },
+  "engines": {}
+}
