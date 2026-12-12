@@ -19,13 +19,6 @@ services:
       # Middlewares : auth + anti-indexation
       - traefik.http.middlewares.jcd-preprod-auth.basicauth.users=${JCD_PREPROD_BASICAUTH:?JCD_PREPROD_BASICAUTH manquant}
       - traefik.http.middlewares.jcd-preprod-noindex.headers.customresponseheaders.X-Robots-Tag=noindex, nofollow, noarchive
-      # validation.jcdserrurier.fr (certificat émis dès que le DNS pointe vers le VPS)
-      - traefik.http.routers.jcd-preprod.rule=Host(`validation.jcdserrurier.fr`)
-      - traefik.http.routers.jcd-preprod.entrypoints=websecure
-      - traefik.http.routers.jcd-preprod.tls=true
-      - traefik.http.routers.jcd-preprod.tls.certresolver=letsencrypt
-      - traefik.http.routers.jcd-preprod.middlewares=jcd-preprod-noindex,jcd-preprod-auth
-      - traefik.http.routers.jcd-preprod.service=jcd-preprod
       # Hôte technique sans DNS (sslip.io -> 76.13.44.177), utilisable immédiatement
       - traefik.http.routers.jcd-preprod-sslip.rule=Host(`jcd-76-13-44-177.sslip.io`)
       - traefik.http.routers.jcd-preprod-sslip.entrypoints=websecure

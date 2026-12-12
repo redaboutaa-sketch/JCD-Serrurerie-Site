@@ -8,6 +8,6 @@ ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 [ -f "$SRC/images.tar.gz" ] && gunzip -c "$SRC/images.tar.gz" | docker load
 [ -f "$SRC/$ENV.env" ] || { echo "pas de $ENV.env dans $SRC" >&2; exit 1; }
 cp -p "$SRC/$ENV.env" "$ROOT/deploy/$ENV.env"; chmod 600 "$ROOT/deploy/$ENV.env"
-flock -w 600 /run/lock/vps-shared-infra.lock docker compose -f "$ROOT/deploy/compose.$ENV.yml" --env-file "$ROOT/deploy/$ENV.env" up -d
+flock -w 600 /run/lock/vps-shared-infra.lock docker compose $("$ROOT/deploy/compose-args.sh" "$ENV") up -d
 "$ROOT/deploy/healthcheck.sh" "$ENV"
 echo ">> restauré $ENV depuis $SRC (le code source est dans $SRC/repo.bundle : git clone $SRC/repo.bundle)"

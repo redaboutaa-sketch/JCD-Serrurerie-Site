@@ -8,7 +8,6 @@ REF="${2:-HEAD}"
 case "$ENV" in preprod|prod) ;; *) echo "env invalide: $ENV" >&2; exit 2;; esac
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 ENVFILE="$ROOT/deploy/$ENV.env"
-COMPOSE="$ROOT/deploy/compose.$ENV.yml"
 LOCK=/run/lock/vps-shared-infra.lock
 [ -f "$ENVFILE" ] || { echo "manquant: $ENVFILE (voir .env.example)" >&2; exit 1; }
 chmod 600 "$ENVFILE"
@@ -35,7 +34,7 @@ if [ -n "$CUR" ] && [ "$CUR" != "$TAG" ]; then set_kv JCD_PREVIOUS_TAG "$CUR"; f
 set_kv JCD_IMAGE_TAG "$TAG"
 
 echo ">> compose up ($ENV, image $TAG, précédente: ${CUR:-aucune})"
-flock -w 600 "$LOCK" docker compose -f "$COMPOSE" --env-file "$ENVFILE" up -d --remove-orphans
+flock -w 600 "$LOCK" docker compose $("$ROOT/deploy/compose-args.sh" "$ENV") up -d --remove-orphans
 
 "$ROOT/deploy/healthcheck.sh" "$ENV"
 echo ">> OK : $ENV déployé en $TAG"

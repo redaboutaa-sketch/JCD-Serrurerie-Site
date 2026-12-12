@@ -1,0 +1,13 @@
+# Surcharge activée seulement quand le DNS validation.jcdserrurier.fr pointe vers le VPS
+# (sinon Let's Encrypt multiplie les échecs et applique des limites).
+# Activer : JCD_VALIDATION_HOST=1 dans deploy/preprod.env, puis deploy/deploy.sh preprod
+services:
+  web:
+    labels:
+      # validation.jcdserrurier.fr (certificat émis dès que le DNS pointe vers le VPS)
+      - traefik.http.routers.jcd-preprod.rule=Host(`validation.jcdserrurier.fr`)
+      - traefik.http.routers.jcd-preprod.entrypoints=websecure
+      - traefik.http.routers.jcd-preprod.tls=true
+      - traefik.http.routers.jcd-preprod.tls.certresolver=letsencrypt
+      - traefik.http.routers.jcd-preprod.middlewares=jcd-preprod-noindex,jcd-preprod-auth
+      - traefik.http.routers.jcd-preprod.service=jcd-preprod

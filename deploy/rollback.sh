@@ -11,5 +11,5 @@ TARGET="${2:-$(grep -E '^JCD_PREVIOUS_TAG=' "$ENVFILE" | cut -d= -f2-)}"
 docker image inspect "jcd-serrurier-web:$TARGET" >/dev/null || { echo "image absente: $TARGET (voir restore.sh)" >&2; exit 1; }
 sed -i "s|^JCD_IMAGE_TAG=.*|JCD_IMAGE_TAG=$TARGET|; s|^JCD_PREVIOUS_TAG=.*|JCD_PREVIOUS_TAG=$CUR|" "$ENVFILE"
 echo ">> rollback $ENV : $CUR -> $TARGET"
-flock -w 600 /run/lock/vps-shared-infra.lock docker compose -f "$ROOT/deploy/compose.$ENV.yml" --env-file "$ENVFILE" up -d
+flock -w 600 /run/lock/vps-shared-infra.lock docker compose $("$ROOT/deploy/compose-args.sh" "$ENV") up -d
 "$ROOT/deploy/healthcheck.sh" "$ENV"
