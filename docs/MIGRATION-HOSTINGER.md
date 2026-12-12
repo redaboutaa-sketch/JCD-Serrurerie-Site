@@ -1,6 +1,8 @@
 # JCD Serrurier : migration de Replit vers le VPS Hostinger
 
-État au 2026-12-12 : préproduction déployée et recettée. Production prête mais **non démarrée**. DNS **non modifié**.
+État au 2026-12-12 17:52 UTC : **production en service sur le VPS** (`jcd-prod-web`), à la suite d'une bascule anticipée et non planifiée.
+L'enregistrement A `@` a été modifié vers `76.13.44.177` au lieu de créer `validation`. Le site a été indisponible (erreur de certificat et 404) entre la propagation DNS et 17:52 UTC, puis la production a été démarrée avec accord du propriétaire. Recette de production : 0 pixel de différence sur les trois formats.
+Replit reste publié pour permettre un retour (§7). Le TXT `replit-verify` est conservé. L'enregistrement `validation` n'existe toujours pas.
 Branche : `migration/hostinger-vps`.
 
 ## 1. Synthèse
