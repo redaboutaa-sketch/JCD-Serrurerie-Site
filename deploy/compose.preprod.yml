@@ -1,0 +1,39 @@
+# JCD Serrurier — PRÉPRODUCTION (validation). Protégée par mot de passe + noindex.
+# Usage : deploy/deploy.sh preprod   (le script fournit --env-file deploy/preprod.env)
+# Aucun port publié sur l'hôte, aucun réseau créé : seul traefik-public (externe) est utilisé.
+name: jcd-preprod
+services:
+  web:
+    image: jcd-serrurier-web:${JCD_IMAGE_TAG:?JCD_IMAGE_TAG manquant}
+    container_name: jcd-preprod-web
+    restart: unless-stopped
+    read_only: true
+    tmpfs: [/var/cache/nginx, /var/run, /tmp]
+    mem_limit: 128m
+    cpus: 0.5
+    networks: [traefik-public]
+    labels:
+      - traefik.enable=true
+      - traefik.docker.network=traefik-public
+      - traefik.http.services.jcd-preprod.loadbalancer.server.port=8080
+      # Middlewares : auth + anti-indexation
+      - traefik.http.middlewares.jcd-preprod-auth.basicauth.users=${JCD_PREPROD_BASICAUTH:?JCD_PREPROD_BASICAUTH manquant}
+      - traefik.http.middlewares.jcd-preprod-noindex.headers.customresponseheaders.X-Robots-Tag=noindex, nofollow, noarchive
+      # validation.jcdserrurier.fr (certificat émis dès que le DNS pointe vers le VPS)
+      - traefik.http.routers.jcd-preprod.rule=Host(`validation.jcdserrurier.fr`)
+      - traefik.http.routers.jcd-preprod.entrypoints=websecure
+      - traefik.http.routers.jcd-preprod.tls=true
+      - traefik.http.routers.jcd-preprod.tls.certresolver=letsencrypt
+      - traefik.http.routers.jcd-preprod.middlewares=jcd-preprod-noindex,jcd-preprod-auth
+      - traefik.http.routers.jcd-preprod.service=jcd-preprod
+      # Hôte technique sans DNS (sslip.io -> 76.13.44.177), utilisable immédiatement
+      - traefik.http.routers.jcd-preprod-sslip.rule=Host(`jcd-76-13-44-177.sslip.io`)
+      - traefik.http.routers.jcd-preprod-sslip.entrypoints=websecure
+      - traefik.http.routers.jcd-preprod-sslip.tls=true
+      - traefik.http.routers.jcd-preprod-sslip.tls.certresolver=letsencrypt
+      - traefik.http.routers.jcd-preprod-sslip.middlewares=jcd-preprod-noindex,jcd-preprod-auth
+      - traefik.http.routers.jcd-preprod-sslip.service=jcd-preprod
+
+networks:
+  traefik-public:
+    external: true
